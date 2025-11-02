@@ -3,13 +3,14 @@
   "version": "1.0.0",
   "description": "A site for booking classes for cooking.",
   "main": "main.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node main.js"
   },
   "author": "Jon Wexler",
   "license": "ISC",
   "dependencies": {
-    "dotenv": "^17.2.3",
     "ejs": "^2.6.1",
     "express": "^4.16.4",
     "express-ejs-layouts": "^2.5.0",
