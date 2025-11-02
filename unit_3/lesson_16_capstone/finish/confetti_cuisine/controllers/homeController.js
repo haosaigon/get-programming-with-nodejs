@@ -15,7 +15,7 @@ var courses = [
   }
 ];
 
-exports.showCourses = (req, res) => {
+/* exports.showCourses = (req, res) => {
   res.render("courses", {
     offeredCourses: courses
   });
@@ -27,4 +27,20 @@ exports.showSignUp = (req, res) => {
 
 exports.postedSignUpForm = (req, res) => {
   res.render("thanks");
+}; */
+
+export default {
+  showCourses: (req, res) => {
+    res.render("courses", {
+      offeredCourses: courses
+    });
+  },
+
+  showSignUp:(req, res) => {
+    res.render("contact");
+  },
+
+  postedSignUpForm:(req, res) => {
+    res.render("thanks");
+  }
 };
